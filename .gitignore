@@ -1,0 +1,35 @@
+# ─── Secrets — NEVER commit these ────────────────────────────────────────────
+.env
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.spec
+
+# ─── Virtual environment ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Runtime / generated files ───────────────────────────────────────────────
+positions.json
+trade_log.jsonl
+*.log
+bot.log
+nohup.out
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
